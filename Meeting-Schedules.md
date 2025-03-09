@@ -1,0 +1,1 @@
+**_Here, we will record our meeting schedules, logs, and a brief summary of each meeting._**
