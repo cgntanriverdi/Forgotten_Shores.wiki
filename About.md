@@ -58,23 +58,5 @@ This project was built as part of a software development course and aims to show
 
 ---
 
-## 🧠 Lessons Learned
-
-- Managing game state transitions (start screen → world → pause → slot save/load)
-- Optimizing rendering and preventing screen tearing
-- Handling serialization for saving/loading across multiple slots
-- Building reusable UI components with consistent design
-
----
-
-## 🔮 Future Plans
-
-- Multiplayer support (LAN-based)
-- Advanced enemy AI and pathfinding
-- Terrain variation and weather systems
-- In-game tutorial and help screens
-- Dynamic events (e.g., storms, migrating enemies)
-
----
 
 Return to the [Home page](Home) or explore the [Team](Team) and [Meeting Schedule](Meeting-Schedule) sections to learn more.
