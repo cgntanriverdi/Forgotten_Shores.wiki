@@ -6,7 +6,7 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ## 🧑‍💻 [Full Name]
 
-# ID:
+### ID:
 
 ### 🎯 Responsibilities
 - *Short summary of your role on the team*
@@ -26,7 +26,7 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ## 🧑‍💻 [Full Name]
 
-# ID:
+### ID:
 
 ### 🎯 Responsibilities
 - *Short summary of your role on the team*
@@ -46,7 +46,7 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ## 🧑‍💻 [Full Name]
 
-# ID:
+### ID:
 
 ### 🎯 Responsibilities
 - *Short summary of your role on the team*
@@ -66,7 +66,7 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ## 🧑‍💻 [Full Name]
 
-# ID:
+### ID:
 
 ### 🎯 Responsibilities
 - *Short summary of your role on the team*
@@ -86,7 +86,7 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ## 🧑‍💻 [Full Name]
 
-# ID:
+### ID:
 
 ### 🎯 Responsibilities
 - *Short summary of your role on the team*
