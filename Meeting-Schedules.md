@@ -67,7 +67,7 @@ Finalize and review the initial version of the Requirements Report.
 ## 🧾 Meeting 3: Feature Implementation Planning  
 Plan and assign tasks for upcoming feature implementations.
 
-### 📆 Date: March 21, 2025
+### 📆 Date: March 14, 2025
 
 ### 👥 Attendees  
 - Fatih Ebrar İnan  
