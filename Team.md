@@ -1,25 +1,106 @@
-Member: Ali Çağan Tanrıverdi 
+# 👥 Team – Forgotten Shores
 
-ID: 22401680
+Meet the developers behind **Forgotten Shores** and explore their contributions to the project. Each member played a crucial role in shaping the design, mechanics, and overall experience of the game.
 
-----------------------------
-Member: 
+-------------------------------
 
-ID: 
+## 🧑‍💻 [Full Name]
 
-----------------------------
-Member: 
+# ID:
 
-ID: 
+### 🎯 Responsibilities
+- *Short summary of your role on the team*
+  > Example: "Focused on environment design, item mechanics, and world interactions."
 
-----------------------------
-Member: 
+### 🧱 Key Implementations
+- ✅ Implemented [feature or system], such as [specifics]
+- 🧪 Fixed [bug/issue] involving [brief description]
+- 🧩 Developed [class/module] to handle [responsibility]
+- 🎨 Designed [UI/visual asset] for [component]
+- 📄 Contributed to [report name] or documentation
 
-ID: 
+### 📈 Lines of Code
+- **+XXX / -YYY** (optional, based on GitHub insights)
 
-----------------------------
-Member: 
+-------------------------------
 
-ID: 
+## 🧑‍💻 [Full Name]
 
-----------------------------
+# ID:
+
+### 🎯 Responsibilities
+- *Short summary of your role on the team*
+  > Example: "Focused on environment design, item mechanics, and world interactions."
+
+### 🧱 Key Implementations
+- ✅ Implemented [feature or system], such as [specifics]
+- 🧪 Fixed [bug/issue] involving [brief description]
+- 🧩 Developed [class/module] to handle [responsibility]
+- 🎨 Designed [UI/visual asset] for [component]
+- 📄 Contributed to [report name] or documentation
+
+### 📈 Lines of Code
+- **+XXX / -YYY** (optional, based on GitHub insights)
+
+-------------------------------
+
+## 🧑‍💻 [Full Name]
+
+# ID:
+
+### 🎯 Responsibilities
+- *Short summary of your role on the team*
+  > Example: "Focused on environment design, item mechanics, and world interactions."
+
+### 🧱 Key Implementations
+- ✅ Implemented [feature or system], such as [specifics]
+- 🧪 Fixed [bug/issue] involving [brief description]
+- 🧩 Developed [class/module] to handle [responsibility]
+- 🎨 Designed [UI/visual asset] for [component]
+- 📄 Contributed to [report name] or documentation
+
+### 📈 Lines of Code
+- **+XXX / -YYY** (optional, based on GitHub insights)
+
+-------------------------------
+
+## 🧑‍💻 [Full Name]
+
+# ID:
+
+### 🎯 Responsibilities
+- *Short summary of your role on the team*
+  > Example: "Focused on environment design, item mechanics, and world interactions."
+
+### 🧱 Key Implementations
+- ✅ Implemented [feature or system], such as [specifics]
+- 🧪 Fixed [bug/issue] involving [brief description]
+- 🧩 Developed [class/module] to handle [responsibility]
+- 🎨 Designed [UI/visual asset] for [component]
+- 📄 Contributed to [report name] or documentation
+
+### 📈 Lines of Code
+- **+XXX / -YYY** (optional, based on GitHub insights)
+
+-------------------------------
+
+## 🧑‍💻 [Full Name]
+
+# ID:
+
+### 🎯 Responsibilities
+- *Short summary of your role on the team*
+  > Example: "Focused on environment design, item mechanics, and world interactions."
+
+### 🧱 Key Implementations
+- ✅ Implemented [feature or system], such as [specifics]
+- 🧪 Fixed [bug/issue] involving [brief description]
+- 🧩 Developed [class/module] to handle [responsibility]
+- 🎨 Designed [UI/visual asset] for [component]
+- 📄 Contributed to [report name] or documentation
+
+### 📈 Lines of Code
+- **+XXX / -YYY** (optional, based on GitHub insights)
+
+
+
