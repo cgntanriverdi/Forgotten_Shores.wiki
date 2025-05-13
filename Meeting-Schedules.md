@@ -66,3 +66,73 @@ March 3, 2025
 
 ---
 
+## 🧾 Meeting 3: Requirements & UI Design Review Meeting:
+Review and finalize Requirements Report V2 and discuss UI Design Report V1 structure.
+
+### 📆 Date
+March 27, 2025
+
+### 👥 Attendees
+- Fatih Ebrar İnan  
+- Çağan Tanrıverdi  
+- Kaan Uz  
+- Ali Batu Sarıca  
+- Eren Gürbüz  
+
+---
+
+### 🗣️ Discussion Topics:
+- Reviewed and approved finalized changes in Requirements Report V2
+- Identified key differences from V1: added detail on game asset management, clarified escape mechanics
+- Introduced UI Design Report V1 and outlined all interface components
+- Mapped Swing and AWT classes to corresponding game systems (e.g., `JButton`, `JLabel`, `JToolTip`)
+- Reviewed gameplay interface structure including crafting window, inventory grid, and visual feedback
+
+---
+
+### 📌 Notes:
+- Confirmed that all UI components will follow a retro pixel-art aesthetic
+- Visual clarity and responsiveness were marked as design priorities
+- Identified and discussed potential UI-related risks such as key binding conflicts and visual clutter
+- Agreed to move forward with playtesting and input responsiveness improvements in the next sprint
+
+---
+
+## 🧾 Meeting 4: Detailed Design & UI Finalization Meeting:
+Review of Detailed Design Report V1 and UI Design Report V2 before submission.
+
+### 📆 Date
+April 25, 2025
+
+### 👥 Attendees
+- Fatih Ebrar İnan  
+- Çağan Tanrıverdi  
+- Kaan Uz  
+- Ali Batu Sarıca  
+- Eren Gürbüz  
+
+---
+
+### 🗣️ Discussion Topics:
+- Finalized class responsibilities and architecture for Detailed Design Report
+- Reviewed the Model-View-Controller (MVC) structure and technology stack
+- Analyzed key packages: Entity, Object, Monster, Tile, Environment, Controller
+- Clarified class interactions and relationships (inheritance, aggregation, association)
+- Evaluated UI Design Report V2 updates:
+  - Integration of BufferedImage for graphics
+  - Updated tooltip and panel logic
+  - Escape mechanism visual enhancements
+- Discussed input handling consistency and cross-platform compatibility
+
+---
+
+### 📌 Notes:
+- Class diagrams for each package were completed and reviewed
+- Discussed performance concerns, especially collision-checking and animation updates
+- Agreed to proceed with playtesting focus in upcoming development cycles
+- Final preparations made for report submission due April 26
+
+---
+
+
+
