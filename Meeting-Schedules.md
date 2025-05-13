@@ -1,8 +1,7 @@
 ## 🧾 Meeting 1: Project and Group Selection Report Meeting:
 Decide what our project will be about.
 
-### 📆 Date
-February 13, 2025
+### 📆 Date: February 13, 2025
 
 ### 👥 Attendees
 - Fatih Ebrar İnan
@@ -28,13 +27,12 @@ February 13, 2025
 - A GitHub repository will be created (assigned to Çağan)
 - The game will revolve around a 10-day survival cycle
 
------------------------------------------
+---
 
 ## 🧾 Meeting 2: Requirements Report Discussion Meeting:
 Finalize and review the initial version of the Requirements Report.
 
-### 📆 Date
-March 3, 2025
+### 📆 Date: March 3, 2025
 
 ### 👥 Attendees
 - Fatih Ebrar İnan  
@@ -66,15 +64,46 @@ March 3, 2025
 
 ---
 
-## 🧾 Meeting 3: Requirements & UI Design Review Meeting:
+## 🧾 Meeting 3: Feature Implementation Planning  
+Plan and assign tasks for upcoming feature implementations.
+
+### 📆 Date: March 21, 2025
+
+### 👥 Attendees  
+- Fatih Ebrar İnan  
+- Çağan Tanrıverdi  
+- Kaan Uz  
+- Ali Batu Sarıca  
+- Eren Gürbüz  
+
+---
+
+### 🗣️ Discussion Topics:
+- Reviewed progress on the Requirements Report and identified areas needing clarification
+- Discussed implementation strategies for core game features:
+  - Inventory system
+  - Crafting mechanics
+  - Day-night cycle
+- Assigned tasks to team members for the development of these features
+- Established deadlines for initial prototypes and integration testing
+
+---
+
+### 📌 Notes:
+- Emphasized the importance of modular code to facilitate future feature additions
+- Decided to use Git more effectively to skip time losses.
+- Scheduled the next meeting for April 9, 2025, to review progress and address any challenges
+
+---
+
+## 🧾 Meeting 4: Requirements & UI Design Review Meeting:
 Review and finalize Requirements Report V2 and discuss UI Design Report V1 structure.
 
-### 📆 Date
-March 27, 2025
+### 📆 Date: March 27, 2025
 
 ### 👥 Attendees
 - Fatih Ebrar İnan  
-- Çağan Tanrıverdi  
+- Çağan Tanrıverdi
 - Kaan Uz  
 - Ali Batu Sarıca  
 - Eren Gürbüz  
@@ -98,11 +127,44 @@ March 27, 2025
 
 ---
 
-## 🧾 Meeting 4: Detailed Design & UI Finalization Meeting:
+## 🧾 Meeting 5: Crafting System & Day Cycle Mechanics Discussion  
+Discuss details of crafting, sleeping, and the day-night system.
+
+### 📆 Date: April 9, 2025
+
+### 👥 Attendees  
+- Fatih Ebrar İnan  
+- Çağan Tanrıverdi  
+- Kaan Uz  
+- Ali Batu Sarıca  
+- Eren Gürbüz  
+
+---
+
+### 🗣️ Discussion Topics:
+- Defined the mechanics of the day-night cycle, including the duration of each phase
+- Discussed sleeping logic: players can sleep at shelters during night to skip time and regain health
+- Finalized the structure of the crafting system:
+  - Players can press “K” to open the crafting window
+  - A screen will display available recipes
+  - Only craftable items (with required materials in inventory) will be interactable
+- Outlined how interaction with resources and crafted tools will function
+
+---
+
+### 📌 Notes:
+- Each in-game day will last 2 real-time minutes, split into 4 stages (day, dusk, night, dawn)
+- Sleeping will only be possible at night and near a shelter
+- Crafting recipes and UI layout were agreed on for implementation
+- Inventory will be checked dynamically to determine craftable items
+- UI feedback for crafting success/failure and required materials will be included
+
+---
+
+## 🧾 Meeting 6: Detailed Design & UI Finalization Meeting:
 Review of Detailed Design Report V1 and UI Design Report V2 before submission.
 
-### 📆 Date
-April 25, 2025
+### 📆 Date: April 25, 2025
 
 ### 👥 Attendees
 - Fatih Ebrar İnan  
@@ -134,5 +196,35 @@ April 25, 2025
 
 ---
 
+## 🧾 Meeting 7: Final Enhancements, Bug Fixing & Demo Preparation  
+Review of Detailed Design Report V2 and preparation for the final lab demo.
 
+### 📆 Date: May 13, 2025
 
+### 👥 Attendees  
+- Fatih Ebrar İnan  
+- Çağan Tanrıverdi  
+- Kaan Uz  
+- Ali Batu Sarıca  
+- Eren Gürbüz  
+
+---
+
+### 🗣️ Discussion Topics:
+- Reviewed and finalized **Detailed Design Report V2**
+- Identified and fixed remaining bugs in:
+  - Inventory interactions
+  - Crafting edge cases
+  - Sleeping and day cycle transitions
+- Applied polish to UI components and game animations
+- Tested full gameplay loop for stability and clarity
+- Recorded final demo gameplay for the May 14 CS102 lab session
+
+---
+
+### 📌 Notes:
+- The game is feature-complete and visually polished
+- All team members contributed last-minute bug fixes and quality improvements
+- Final build and demo recording were successfully completed and archived
+
+---
