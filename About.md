@@ -30,7 +30,7 @@ This project was built as part of a software development course and aims to show
   A visual time system creates a sense of progression and urgency over the course of 10 days.
 
 - 🧟 **Enemies & Combat**  
-  Hostile wildlife (like wolves) roam the island. Players must defend themselves using crafted weapons.
+  Island natives roam the island. Players must defend themselves using crafted weapons.
 
 - 💬 **Environmental Interaction**  
   Objects like trees and campfires can be interacted with using intuitive prompts (e.g., “Press F”).
