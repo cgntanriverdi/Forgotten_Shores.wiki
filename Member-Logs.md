@@ -26,13 +26,23 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 - Developed collision and interaction logic for **stones, trees, apple trees, and bushes**, enabling realistic world interaction.
 - Cleaned up deprecated classes to improve code maintainability and resolved compiler issues.
 - Contributed to the project’s `README.md`, documenting new features and setup instructions.
-24-30 March
-31 March – 6 April
-7-13 April 
-14-20 April 
-21-27 April
-28 April – 4 May
-5 May – 11 May
+
+#### 17-23 March
+-  
+#### 24-30 March
+- 
+#### 31 March – 6 April
+- 
+#### 7-13 April
+- 
+#### 14-20 April
+- 
+#### 21-27 April
+- 
+#### 28 April – 4 May
+- 
+#### 5 May – 11 May
+- 
 
 ---
 
@@ -50,7 +60,9 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
   > Example: "Save system which could hold entire data from game added. Designs of start screen, credit screen and pause panel created. They are implemented into game."
 
 ### 🧱 Weekly Logs
-24-30 March
+#### 17-23 March
+None
+#### 24-30 March
 1.	Image for start screen created (2-3 hours).
 2.	Buttons added to start screen created connection between game and screen. (2 hours).
 3.	Shelter, spear, torch, axe and campfire objects have added. (2 hours).
@@ -58,13 +70,13 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 5.	Key and door classes added (1 hours).
 6.	Interaction with key “f” added. Player can collect items from map. (2 hours).
 
-31 March – 6 April
+#### 31 March – 6 April
 1.	Credit screen with our names added. (2 hours).
 2.	Bug for inventory fixed. If ınventory is full player can’t collect objects (1 hour).
 3.	Bug for apple harvesting fixed. If apple harvested before from a tree, that tree can’t be harvested anymore (1 hour).
 4.	Bug for displaying new objects fixed. Apple-Inventory relation fixed. (2 hours).
 
-7-13 April 
+#### 7-13 April 
 1.	When player drop an item, player was continuing to possess that item’s feature it is fixed (1 hour).
 2.	New font created and added to game. Design for start screen changed (2 hours).
 3.	Equip mechanism for all objects added (2 hours).
@@ -72,13 +84,13 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 5.	Dropping was crashed due to changes in interaction methods. It is fixed again (2 hours).
 6.	Clonable interface added to item class (30 minutes).
 
-14-20 April 
+#### 14-20 April 
 None
 
-21-27 April
+#### 21-27 April
 1.	Credit screen with a nice night island image created and implemented into game (3 hours).
 
-28 April – 4 May
+#### 28 April – 4 May
 1.	Pause panel with 4 buttons “Continue”, “Load”, “Return Menu”, “Exit” added (2.5 hours).
 2.	Partial implementation for save system added (2 hours).
 3.	Bug for crafting fixed. Crafted items can be equipped (1 hour).
@@ -89,7 +101,7 @@ None
 8.	Save for monsters and pigs added (2 hours).
 9.	Day counter and day state added to save system (2 hours).
 
-5 May – 11 May
+#### 5 May – 11 May
 1.	Treasure and key mechanism added (2 hours).
 
 
@@ -107,13 +119,22 @@ None
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
 ### 🧱 Weekly Logs
-24-30 March
-31 March – 6 April
-7-13 April 
-14-20 April 
-21-27 April
-28 April – 4 May
-5 May – 11 May
+#### 17-23 March
+-  
+#### 24-30 March
+- 
+#### 31 March – 6 April
+- 
+#### 7-13 April
+- 
+#### 14-20 April
+- 
+#### 21-27 April
+- 
+#### 28 April – 4 May
+- 
+#### 5 May – 11 May
+- 
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -129,13 +150,22 @@ None
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
 ### 🧱 Weekly Logs
-24-30 March
-31 March – 6 April
-7-13 April 
-14-20 April 
-21-27 April
-28 April – 4 May
-5 May – 11 May
+#### 17-23 March
+-  
+#### 24-30 March
+- 
+#### 31 March – 6 April
+- 
+#### 7-13 April
+- 
+#### 14-20 April
+- 
+#### 21-27 April
+- 
+#### 28 April – 4 May
+- 
+#### 5 May – 11 May
+- 
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -151,14 +181,22 @@ None
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
 ### 🧱 Weekly Logs
-24-30 March
-31 March – 6 April
-7-13 April 
-14-20 April 
-21-27 April
-28 April – 4 May
-5 May – 11 May
-
+#### 17-23 March
+-  
+#### 24-30 March
+- 
+#### 31 March – 6 April
+- 
+#### 7-13 April
+- 
+#### 14-20 April
+- 
+#### 21-27 April
+- 
+#### 28 April – 4 May
+- 
+#### 5 May – 11 May
+- 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
 
