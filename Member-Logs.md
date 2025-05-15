@@ -15,34 +15,50 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 ---
 
 ### 🧱 Weekly Logs
-- Implemented **apple collection system**, including spawning apples on trees and adding them to the inventory.
-- Developed and implemented **crafting recipes** for all core items.
-- Integrated a **start screen** that transitions into the main game loop.
-- Fixed multiple performance and compatibility issues:
-  - FPS locking to 60 for consistent gameplay.
-  - Resolution detection to fix screen scaling.
-  - Visual rendering bug on Windows.
-  - Game crash and run failure on launch.
-- Developed collision and interaction logic for **stones, trees, apple trees, and bushes**, enabling realistic world interaction.
-- Cleaned up deprecated classes to improve code maintainability and resolved compiler issues.
-- Contributed to the project’s `README.md`, documenting new features and setup instructions.
+#### 17–23 March
+- *(No commits this week)*
 
-#### 17-23 March
--  
-#### 24-30 March
-- 
+#### 24–30 March
+- Integrated the start screen with `Main`.
+- Dealt with exceptions and fixed performance issues.
+- Updated the `README.md` file with project details.
+
 #### 31 March – 6 April
-- 
-#### 7-13 April
-- 
-#### 14-20 April
-- 
-#### 21-27 April
-- 
+- Added tree object and integrated it into the world.
+- Added apple trees with random spawning logic.
+- Fixed distribution rates of trees for natural layout.
+- Added bushes for environmental variety.
+- Fixed TileManager to prevent visual bugs.
+- Implemented apple interaction system:
+  - Added apples to the game.
+  - Enabled collecting apples from trees.
+  - Made apples go directly into inventory.
+  - Fixed additional visual bugs during interaction.
+
+#### 7–13 April
+- *(No commits this week)*
+
+#### 14–20 April
+- *(No commits this week)*
+
+#### 21–27 April
+- Added stone object and implemented stone patch spawning across the map.
+
 #### 28 April – 4 May
-- 
+- Fixed bush collisions (player can now walk through them).
+- Capped FPS to 60 for consistent performance.
+- Added FPS counter to the UI.
+- Fixed Windows-specific visual rendering bug.
+- Fixed resolution detection logic to better handle screen scaling.
+- Resolved launch crash issue; game runs successfully again.
+
 #### 5 May – 11 May
-- 
+- Implemented crafting recipes for all necessary items.
+
+#### 12 May – 18 May
+- Deleted deprecated `SuperObject` class.
+- Fixed compiler issues related to outdated references.
+
 
 ---
 
@@ -104,6 +120,8 @@ None
 #### 5 May – 11 May
 1.	Treasure and key mechanism added (2 hours).
 
+#### 12 May – 18 May
+
 
 ### 📈 Lines of Code
 - **+1911 / -297** 
@@ -135,6 +153,7 @@ None
 - 
 #### 5 May – 11 May
 - 
+#### 12 May – 18 May
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -166,6 +185,7 @@ None
 - 
 #### 5 May – 11 May
 - 
+#### 12 May – 18 May
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -197,6 +217,8 @@ None
 - 
 #### 5 May – 11 May
 - 
+#### 12 May – 18 May
+
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
 
