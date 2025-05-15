@@ -10,22 +10,22 @@ Meet the developers behind **Forgotten Shores** and explore their contributions 
 
 ### 🎯 Responsibilities
 Focused on **environment design**, **item mechanics**, **bug fixing**, and **performance optimization**.  
-> Led the integration of natural world objects (trees, bushes, stones, apples), implemented the crafting recipes, resolved critical bugs related to rendering, and improved the game’s performance and UI responsiveness.
+-> Led the integration of natural world objects (trees, bushes, stones, apples), implemented the crafting recipes, resolved critical bugs related to rendering, and improved the game’s performance and UI responsiveness.
 
 ---
 
 ### 🧱 Key Implementations
-- ✅ Implemented **apple collection system**, including spawning apples on trees and adding them to the inventory.
-- ✅ Developed and implemented **crafting recipes** for all core items.
-- ✅ Integrated a **start screen** that transitions into the main game loop.
-- 🧪 Fixed multiple performance and compatibility issues:
+- Implemented **apple collection system**, including spawning apples on trees and adding them to the inventory.
+- Developed and implemented **crafting recipes** for all core items.
+- Integrated a **start screen** that transitions into the main game loop.
+- Fixed multiple performance and compatibility issues:
   - FPS locking to 60 for consistent gameplay.
   - Resolution detection to fix screen scaling.
   - Visual rendering bug on Windows.
   - Game crash and run failure on launch.
-- 🧩 Developed collision and interaction logic for **stones, trees, apple trees, and bushes**, enabling realistic world interaction.
-- 🧩 Cleaned up deprecated classes to improve code maintainability and resolved compiler issues.
-- 📄 Contributed to the project’s `README.md`, documenting new features and setup instructions.
+- Developed collision and interaction logic for **stones, trees, apple trees, and bushes**, enabling realistic world interaction.
+- Cleaned up deprecated classes to improve code maintainability and resolved compiler issues.
+- Contributed to the project’s `README.md`, documenting new features and setup instructions.
 
 ---
 
