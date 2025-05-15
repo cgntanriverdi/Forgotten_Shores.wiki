@@ -50,11 +50,13 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 4.	Method for displaying objects on map added. (90 minutes).
 5.	Key and door classes added (1 hours).
 6.	Interaction with key “f” added. Player can collect items from map. (2 hours).
+
 31 March – 6 April
 1.	Credit screen with our names added. (2 hours).
 2.	Bug for inventory fixed. If ınventory is full player can’t collect objects (1 hour).
 3.	Bug for apple harvesting fixed. If apple harvested before from a tree, that tree can’t be harvested anymore (1 hour).
 4.	Bug for displaying new objects fixed. Apple-Inventory relation fixed. (2 hours).
+
 7-13 April 
 1.	When player drop an item, player was continuing to possess that item’s feature it is fixed (1 hour).
 2.	New font created and added to game. Design for start screen changed (2 hours).
@@ -62,10 +64,13 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 4.	Bug for dropping apple fixed (1 hour).
 5.	Dropping was crashed due to changes in interaction methods. It is fixed again (2 hours).
 6.	Clonable interface added to item class (30 minutes).
+
 14-20 April 
 None
+
 21-27 April
 1.	Credit screen with a nice night island image created and implemented into game (3 hours).
+
 28 April – 4 May
 1.	Pause panel with 4 buttons “Continue”, “Load”, “Return Menu”, “Exit” added (2.5 hours).
 2.	Partial implementation for save system added (2 hours).
@@ -76,9 +81,9 @@ None
 7.	Position of player after save adjusted (1 hour).
 8.	Save for monsters and pigs added (2 hours).
 9.	Day counter and day state added to save system (2 hours).
+
 5 May – 11 May
 1.	Treasure and key mechanism added (2 hours).
-
 
 
 ### 📈 Lines of Code
