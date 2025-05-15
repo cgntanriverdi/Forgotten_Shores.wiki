@@ -14,7 +14,7 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 
 ---
 
-### 🧱 Key Implementations
+### 🧱 Weekly Logs
 - Implemented **apple collection system**, including spawning apples on trees and adding them to the inventory.
 - Developed and implemented **crafting recipes** for all core items.
 - Integrated a **start screen** that transitions into the main game loop.
@@ -26,6 +26,13 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 - Developed collision and interaction logic for **stones, trees, apple trees, and bushes**, enabling realistic world interaction.
 - Cleaned up deprecated classes to improve code maintainability and resolved compiler issues.
 - Contributed to the project’s `README.md`, documenting new features and setup instructions.
+24-30 March
+31 March – 6 April
+7-13 April 
+14-20 April 
+21-27 April
+28 April – 4 May
+5 May – 11 May
 
 ---
 
@@ -42,7 +49,7 @@ Focused on **environment design**, **item mechanics**, **bug fixing**, and **per
 - *Focused on designs of Panels and Save System*
   > Example: "Save system which could hold entire data from game added. Designs of start screen, credit screen and pause panel created. They are implemented into game."
 
-### 🧱 Key Implementations
+### 🧱 Weekly Logs
 24-30 March
 1.	Image for start screen created (2-3 hours).
 2.	Buttons added to start screen created connection between game and screen. (2 hours).
@@ -99,12 +106,14 @@ None
 - *Short summary of your role on the team*
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
-### 🧱 Key Implementations
-- ✅ Implemented [feature or system], such as [specifics]
-- 🧪 Fixed [bug/issue] involving [brief description]
-- 🧩 Developed [class/module] to handle [responsibility]
-- 🎨 Designed [UI/visual asset] for [component]
-- 📄 Contributed to [report name] or documentation
+### 🧱 Weekly Logs
+24-30 March
+31 March – 6 April
+7-13 April 
+14-20 April 
+21-27 April
+28 April – 4 May
+5 May – 11 May
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -119,12 +128,14 @@ None
 - *Short summary of your role on the team*
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
-### 🧱 Key Implementations
-- ✅ Implemented [feature or system], such as [specifics]
-- 🧪 Fixed [bug/issue] involving [brief description]
-- 🧩 Developed [class/module] to handle [responsibility]
-- 🎨 Designed [UI/visual asset] for [component]
-- 📄 Contributed to [report name] or documentation
+### 🧱 Weekly Logs
+24-30 March
+31 March – 6 April
+7-13 April 
+14-20 April 
+21-27 April
+28 April – 4 May
+5 May – 11 May
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
@@ -139,12 +150,14 @@ None
 - *Short summary of your role on the team*
   > Example: "Focused on environment design, item mechanics, and world interactions."
 
-### 🧱 Key Implementations
-- ✅ Implemented [feature or system], such as [specifics]
-- 🧪 Fixed [bug/issue] involving [brief description]
-- 🧩 Developed [class/module] to handle [responsibility]
-- 🎨 Designed [UI/visual asset] for [component]
-- 📄 Contributed to [report name] or documentation
+### 🧱 Weekly Logs
+24-30 March
+31 March – 6 April
+7-13 April 
+14-20 April 
+21-27 April
+28 April – 4 May
+5 May – 11 May
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
