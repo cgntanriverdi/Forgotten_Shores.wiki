@@ -163,7 +163,7 @@ None
 - Some UI fixes are made. (30 minutes).
 - Storyline added. (15 minutes). 
 #### 5 May – 11 May
-- Added a different escape route via a crafted boat which requires a lot of materials added.
+- Added a different escape route via a crafted boat which requires a lot of materials added. (1 hour).
 #### 12 May – 18 May
 - None
 ### 📈 Lines of Code
