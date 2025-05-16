@@ -128,35 +128,46 @@ None
 
 -------------------------------
 
-## 🧑‍💻 [Full Name]
+## 🧑‍💻 Kaan Uz
 
-### ID:
+### ID: 22402376
 
 ### 🎯 Responsibilities
-- *Short summary of your role on the team*
-  > Example: "Focused on environment design, item mechanics, and world interactions."
+- *Core game mechanics, process, and UI*
+  > Example: "Constructed the core classes of the game such as Entity.java, Player.java, Tile.java, TileManager.java etc. Player movement, tile management, combat, day cycle, sleeping, world design, full screen mode, eating mechanic revision, tree breaking mechanic, brightening item, two escape routes (1. stay alive until day 10, 2. craft a boat that requires a lot of materials), UI improvements and fixes, storyline added."
 
 ### 🧱 Weekly Logs
 #### 17-23 March
--  
+-  None
 #### 24-30 March
-- 
+- Core classes of the game: Entity.java, Player.java, Tile.java, TileManager.java are added. (2.5 hour).
+- Collision checking system added. (2 hour).
 #### 31 March – 6 April
-- 
+- Combat (attacking) mechanic added. (2.5 hour).
+- AssetSetter class that sets the map added. (1 hour).
+- World.txt updated. (1 hour).
 #### 7-13 April
-- 
+- Full screen mode added. (3 hours).
+- Eating mechanic revised. (30 minutes).
 #### 14-20 April
-- 
+- None
 #### 21-27 April
-- 
+- Day cycle added. (2.5 hours).
+- Tree breaking system added. (5 hours).
+- Enabled the player to die in day 10-improved the end game screen. (30 minutes).
 #### 28 April – 4 May
-- 
+- Torch object that enables to player brighten the environment added. (45 minutes).
+- Hunger, thirst, hp relation added (now when hunger and thirst level gets 0, hp level decreases). (30 minutes).
+- Sleeping mechanic added. (45 minutes).
+- Day counter added. (15 minutes).
+- Some UI fixes are made. (30 minutes).
+- Storyline added. (15 minutes). 
 #### 5 May – 11 May
-- 
+- Added a different escape route via a crafted boat which requires a lot of materials added.
 #### 12 May – 18 May
-
+- None
 ### 📈 Lines of Code
-- **+XXX / -YYY** (optional, based on GitHub insights)
+- **+1766 / -301**
 
 -------------------------------
 
