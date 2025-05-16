@@ -171,35 +171,98 @@ None
 
 -------------------------------
 
-## 🧑‍💻 [Full Name]
+## 🧑‍💻 Ali Çağan Tanrıverdi
 
-### ID:
+### ID: 22401680
 
 ### 🎯 Responsibilities
-- *Short summary of your role on the team*
-  > Example: "Focused on environment design, item mechanics, and world interactions."
+- Designed and implemented core gameplay systems, UI, world interactions, draw pixel arts for a 2D pixel-art survival RPG.
 
 ### 🧱 Weekly Logs
-#### 17-23 March
--  
-#### 24-30 March
-- 
-#### 31 March – 6 April
-- 
-#### 7-13 April
-- 
-#### 14-20 April
-- 
-#### 21-27 April
-- 
-#### 28 April – 4 May
-- 
-#### 5 May – 11 May
-- 
-#### 12 May – 18 May
+
+#### 13-19 February ( 1 hour )
+Initial commit and project setup.
+Added basic README and directory structure.
+
+#### 24-30 March ( 20 hours )
+Added player pixel art with walking animations.
+Created 50x50 map (world01.txt) and set up tile system (grass, sand, water).
+Organized source files into packages: main, entity, tile.
+Fixed map and resource loading errors (e.g., ArrayIndexOutOfBoundsException, IllegalArgumentException).
+Enabled WASD movement and collision logic.
+Scaled player sprite (48x48 → 84x84), improved visibility with camera zoom.
+Updated grass tile visuals.
+
+#### 31 March – 6 April ( 25 hours )
+Implemented animated torch, axe, and spear sprites.
+Extended world visuals (added sand & water to maps).
+Introduced tooltip interaction system (jtooltip).
+Created NPC class with collision and idle animation.
+Added NPC "Mysterious Stranger" with dialogue boxes and cooldown logic.
+Introduced health and hunger bars with dynamic visual representation.
+Refactored object handling: merged SuperObject into base Entity class.
+Sorted entity rendering by worldY.
+Added custom UI font.
+Introduced basic monster with AI, movement, damage logic, and animations.
+Implemented player combat system (click to attack, hitboxes, animations).
+Fixed bugs related to invincibility, monster death logic, and animation.
+Added character stats UI (level, STR, DEX, equipment slots, coin, EXP).
+Created parchment-style UI with toggle key (C).
+Initialized default stats, weapon, and shield logic.
+
+#### 7-13 April ( 25 hours )
+Added inventory system: pickup, stacking, slot handling.
+Item hotbar (1–5 key selection).
+Equip/unequip logic via 'E' key.
+Introduced healing consumables and equipment modifiers.
+Highlighted equipped items in UI.
+Refactored object and collision code.
+Adapted screen size to resolution dynamically.
+Improved rendering via paintComponent method.
+Handled null weapon/shield states in UI with default labels.
+
+#### 21-27 April ( 20 hours )
+Refined tile damage system to prevent multiple hits per attack.
+Improved interactive tile logic (trees): spawning wood, controlled destruction.
+Added crafting system with:
+Crafting UI ('K' key)
+Recipe framework (CraftingCategory, CraftingRecipe)
+Inventory checks for materials
+Created torch crafting recipe as example.
+
+#### 28 April – 4 May ( 10 hours )
+Introduced pig monster with flee-on-hit behavior.
+Added raw meat drops on pig death.
+Improved object rendering and item stacking (e.g., stones).
+Resolved issues with oversized sprites (e.g., rock.png crashing JVM).
+Added tree image randomization for visual variety.
+Added multiple grass tile textures with randomized selection.
+
+#### 5 May – 11 May ( 25 hours )
+Scaled images at initialization for consistent performance.
+Capped frame rate to 60 FPS for stability.
+Optimized lighting system: smoother gradation, fewer color stops.
+Buffered crafting UI rendering for better performance.
+Initialized inventory earlier to support UI notifications.
+Dialogue system now supports multipage text and navigation via arrow keys.
+Improved dialogue pacing and visual polish.
+Standardized image scaling across all entities.
+Fixed fullscreen issues on macOS using Toolkit.getDefaultToolkit().
+
+#### 12 May – 18 May ( 5 hours )
+Replaced chest item from spear to axe for testing.
+Moved chest to more accessible map location.
+Increased player movement speed.
+Saved key possession state across sessions.
+Cleaned UI: removed level, experience, and coin displays.
+Added in-game display for quit instructions.
+Adjusted depletion rates for hunger/thirst for better pacing.
+Updated boat and chest sprites for improved visual quality.
 
 ### 📈 Lines of Code
-- **+XXX / -YYY** (optional, based on GitHub insights)
+**+5164 / -1681** ( net 3483 lines )
+
+
 
 -------------------------------
 
@@ -232,6 +295,7 @@ None
 
 ### 📈 Lines of Code
 - **+XXX / -YYY** (optional, based on GitHub insights)
+
 
 
 
