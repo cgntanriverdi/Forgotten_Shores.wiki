@@ -176,7 +176,7 @@ None
 ### ID: 22401680
 
 ### 🎯 Responsibilities
-- Designed and implemented core gameplay systems, UI, world interactions, draw pixel arts for a 2D pixel-art survival RPG.
+- Designed and implemented key systems including player movement, combat, inventory, and crafting. Created and organized the game world using custom maps and tiles, developed intuitive UI components for health, hunger, stats, and crafting, drew pixel arts for the whole game, and ensured smooth visual rendering and responsive controls across devices. Handled bug fixes, optimization, and visual polish, while maintaining structured and scalable code architecture.
 
 ### 🧱 Weekly Logs
 
