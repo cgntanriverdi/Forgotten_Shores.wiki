@@ -133,7 +133,7 @@ None
 ### ID: 22402376
 
 ### 🎯 Responsibilities
-- *Core game mechanics, process, and UI*
+- *Core game mechanics, process, world interactions, and UI*
   > Example: "Constructed the core classes of the game such as Entity.java, Player.java, Tile.java, TileManager.java etc. Player movement, tile management, combat, day cycle, sleeping, world design, full screen mode, eating mechanic revision, tree breaking mechanic, brightening item, two escape routes (1. stay alive until day 10, 2. craft a boat that requires a lot of materials), UI improvements and fixes, storyline added."
 
 ### 🧱 Weekly Logs
