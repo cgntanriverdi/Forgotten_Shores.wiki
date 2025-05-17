@@ -18,6 +18,6 @@ This Wiki is the central place for understanding how the project works, meeting 
 
 Curious who’s building this or when our next check-in is?
 
-- 📆 [Meeting Schedule](Meeting-Schedule)
-- 👥 [Team Page](Team)
+- 📆 [Meeting Schedule](Meeting-Schedules)
+- 👥 [Team Page](Member-Logs)
 
