@@ -266,35 +266,42 @@ Updated boat and chest sprites for improved visual quality.
 
 -------------------------------
 
-## 🧑‍💻 [Full Name]
+## 🧑‍💻 Ali Batu Sarıca
 
-### ID:
+### ID: 22403376
 
 ### 🎯 Responsibilities
-- *Short summary of your role on the team*
-  > Example: "Focused on environment design, item mechanics, and world interactions."
+- *Worked on necessary mechanics and settings of the game, such as player movement, application settings, UI. Made pause (except pause menu) and gameOver states. Added HP bar to enemies, completely overhauled and expanded the map 25 times compared to the prototype. Added thirst, water drinking/purifying mechanics, cooking mechanism and the poisoning mechanism. Worked on fullscreen optimizations related to operating system issues (screen tearing) and worked on pixel arts of water bucket and shelter. Worked on few bugfixes.*
 
 ### 🧱 Weekly Logs
-#### 17-23 March
--  
-#### 24-30 March
+#### 17-23 March (30 mins- 1 hour)
+-  Created the main panel of the game.
+#### 24-30 March (4-5 hours)
+- Implemented basic player movement (key handling etc.).
+- Added world settings.
+- Added UI class.
+#### 31 March – 6 April (3 hours)
+- Added monster reaction to player damage with its related methods.
+#### 7-13 April (3 hours)
+- Implemented game over screen related methods.
+#### 14-20 April (0 Hours due to midterms)
 - 
-#### 31 March – 6 April
-- 
-#### 7-13 April
-- 
-#### 14-20 April
-- 
-#### 21-27 April
-- 
-#### 28 April – 4 May
-- 
-#### 5 May – 11 May
-- 
-#### 12 May – 18 May
-
+#### 21-27 April (5-10 hours, mainly designing the map)
+- Expanded and overhauled the map. Lakes, ponds and various other landscapes were implemented into map.
+- Changed world settings to work compatible with the new map.
+#### 28 April – 4 May (7-10 hours)
+- Added water bucket, thirst, water purifying, drinking and poisoning mechanics.
+- Made artwork of empty/filled water bucket object.
+- Implemented meat cooking and expanded the same poisoning mechanism to raw meat as well.
+- Fixed shelter object's image.
+- Fixed the bug where dead pig would drop infinite meat.
+- Made fullscreen optimizations to fix screen tearing.
+#### 5 May – 11 May (30 mins)
+- Worked on UML diagram.
+#### 12 May – 18 May (30 mins)
+- Fixed UML diagram.
 ### 📈 Lines of Code
-- **+XXX / -YYY** (optional, based on GitHub insights)
+- **+1332 / -158** (net 1174 lines)
 
 
 
